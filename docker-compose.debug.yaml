@@ -1,3 +1,0 @@
-services:
-  ffc-pay-report-generator:
-    command: npm run start:debug
