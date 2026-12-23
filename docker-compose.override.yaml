@@ -7,6 +7,8 @@ services:
       target: development
     image: ffc-pay-report-generator-development
     container_name: ffc-pay-report-generator-development
+    ports:
+      - "127.0.0.1:3018:3018"
     volumes:
       - ./app:/home/node/app
       - ./package.json:/home/node/package.json:ro
